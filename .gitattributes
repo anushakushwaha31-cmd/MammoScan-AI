@@ -1,0 +1,2 @@
+mammoscan_v2/outputs/checkpoints/*.pt filter=lfs diff=lfs merge=lfs -text
+mammoscan_v2/outputs/improvement/*.pt filter=lfs diff=lfs merge=lfs -text
